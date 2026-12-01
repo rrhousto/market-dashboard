@@ -1,5 +1,5 @@
 {
-  "asOf": "Dec 1, 2026 05:35 UTC",
+  "asOf": "Dec 1, 2026 09:43 UTC",
   "indices": {
     "spx": {
       "val": "7,345",
@@ -17,7 +17,7 @@
       "ytd": "+9.7%"
     },
     "vix": {
-      "val": "21.96",
+      "val": "21.19",
       "note": "elevated \u00b7 caution"
     }
   },
@@ -96,7 +96,7 @@
     },
     {
       "label": "WTI Crude",
-      "val": "$83.8",
+      "val": "$83.2",
       "note": "real-time futures",
       "cls": "neg"
     }
@@ -152,7 +152,7 @@
     {
       "color": "#ba7517",
       "text": "Volatility spike active",
-      "sub": "VIX 22.0 \u2014 above normal; monitor risk"
+      "sub": "VIX 21.2 \u2014 above normal; monitor risk"
     },
     {
       "color": "#1d9e75",
