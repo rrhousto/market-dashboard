@@ -1,30 +1,30 @@
 {
-  "asOf": "Dec 3, 2026 20:51 UTC",
+  "asOf": "Dec 4, 2026 10:30 UTC",
   "indices": {
     "spx": {
-      "val": "7,396",
-      "chg": "-0.08%",
-      "ytd": "+7.8%"
+      "val": "7,406",
+      "chg": "+0.06%",
+      "ytd": "+8.0%"
     },
     "ndx": {
-      "val": "24,731",
-      "chg": "+0.17%",
-      "ytd": "+6.4%"
+      "val": "24,773",
+      "chg": "+0.34%",
+      "ytd": "+6.6%"
     },
     "rut": {
-      "val": "2,778",
-      "chg": "-0.12%",
+      "val": "2,779",
+      "chg": "-0.09%",
       "ytd": "+10.8%"
     },
     "vix": {
-      "val": "18.72",
-      "note": "calm \u00b7 normal"
+      "val": "20.67",
+      "note": "elevated \u00b7 caution"
     }
   },
   "sectors": [
     {
       "name": "Energy",
-      "ytd": 40.3
+      "ytd": 40.4
     },
     {
       "name": "Cons Staples",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Tech",
-      "ytd": 15.9
+      "ytd": 16.2
     },
     {
       "name": "Materials",
@@ -44,7 +44,7 @@
     },
     {
       "name": "Real Estate",
-      "ytd": 11.2
+      "ytd": 11.3
     },
     {
       "name": "Industrials",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Utilities",
-      "ytd": 5.5
+      "ytd": 5.6
     },
     {
       "name": "Financials",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Cons Disc",
-      "ytd": 2.6
+      "ytd": 2.7
     },
     {
       "name": "Comm Svcs",
@@ -96,7 +96,7 @@
     },
     {
       "label": "WTI Crude",
-      "val": "$84.3",
+      "val": "$82.8",
       "note": "real-time futures",
       "cls": "neg"
     }
@@ -105,38 +105,38 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 345.7,
-      "chg": -1.5,
-      "m1": 4.2,
-      "m3": 8.1,
-      "dd": -3.6
+      "price": 346.85,
+      "chg": -1.17,
+      "m1": 4.6,
+      "m3": 8.5,
+      "dd": -3.3
     },
     {
       "sym": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 150.21,
-      "chg": -1.0,
-      "m1": -27.2,
-      "m3": -34.6,
-      "dd": -37.1
+      "price": 150.57,
+      "chg": -0.76,
+      "m1": -27.0,
+      "m3": -34.5,
+      "dd": -37.0
     },
     {
       "sym": "MSFT",
       "name": "Microsoft Corporatio",
-      "price": 466.57,
-      "chg": -2.09,
-      "m1": -10.3,
-      "m3": -6.4,
-      "dd": -15.9
+      "price": 467.11,
+      "chg": -1.98,
+      "m1": -10.2,
+      "m3": -6.3,
+      "dd": -15.8
     },
     {
       "sym": "JPM",
       "name": "JP Morgan Chase & Co",
-      "price": 321.48,
-      "chg": -1.11,
-      "m1": -4.9,
-      "m3": -9.9,
-      "dd": -11.5
+      "price": 320.91,
+      "chg": -1.29,
+      "m1": -5.0,
+      "m3": -10.1,
+      "dd": -11.7
     },
     {
       "sym": "XOM",
@@ -150,14 +150,14 @@
   ],
   "signals": [
     {
-      "color": "#1d9e75",
-      "text": "Volatility calm",
-      "sub": "VIX 18.7 \u2014 normal range"
+      "color": "#ba7517",
+      "text": "Volatility spike active",
+      "sub": "VIX 20.7 \u2014 above normal; monitor risk"
     },
     {
       "color": "#1d9e75",
       "text": "Energy leading YTD",
-      "sub": "+40.3% YTD \u2014 momentum sector"
+      "sub": "+40.4% YTD \u2014 momentum sector"
     },
     {
       "color": "#e24b4a",
@@ -189,7 +189,7 @@
       102.16,
       101.21,
       98.06,
-      98.75
+      98.88
     ],
     "ndx": [
       100.0,
@@ -197,7 +197,7 @@
       105.86,
       100.25,
       96.47,
-      97.48
+      97.63
     ],
     "rut": [
       100.0,
@@ -205,7 +205,7 @@
       95.41,
       95.92,
       93.86,
-      94.77
+      94.79
     ]
   }
 }
