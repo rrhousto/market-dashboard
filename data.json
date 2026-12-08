@@ -1,5 +1,5 @@
 {
-  "asOf": "Dec 8, 2026 04:03 UTC",
+  "asOf": "Dec 8, 2026 06:58 UTC",
   "indices": {
     "spx": {
       "val": "7,223",
@@ -96,7 +96,7 @@
     },
     {
       "label": "WTI Crude",
-      "val": "$81.2",
+      "val": "$81.3",
       "note": "real-time futures",
       "cls": "neg"
     }
