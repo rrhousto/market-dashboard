@@ -1,70 +1,70 @@
 {
-  "asOf": "Dec 10, 2026 09:12 UTC",
+  "asOf": "Dec 11, 2026 07:29 UTC",
   "indices": {
     "spx": {
-      "val": "7,258",
-      "chg": "+0.01%",
-      "ytd": "+5.8%"
+      "val": "7,047",
+      "chg": "-2.91%",
+      "ytd": "+2.7%"
     },
     "ndx": {
-      "val": "24,063",
-      "chg": "+0.16%",
-      "ytd": "+3.6%"
+      "val": "23,334",
+      "chg": "-3.03%",
+      "ytd": "+0.4%"
     },
     "rut": {
-      "val": "2,735",
-      "chg": "+0.68%",
-      "ytd": "+9.0%"
+      "val": "2,653",
+      "chg": "-2.99%",
+      "ytd": "+5.8%"
     },
     "vix": {
-      "val": "21.82",
+      "val": "26.23",
       "note": "elevated \u00b7 caution"
     }
   },
   "sectors": [
     {
       "name": "Energy",
-      "ytd": 40.3
+      "ytd": 38.0
     },
     {
       "name": "Cons Staples",
-      "ytd": 19.9
+      "ytd": 18.0
     },
     {
       "name": "Health",
-      "ytd": 19.7
-    },
-    {
-      "name": "Materials",
-      "ytd": 13.7
+      "ytd": 17.0
     },
     {
       "name": "Real Estate",
-      "ytd": 12.1
+      "ytd": 10.0
+    },
+    {
+      "name": "Materials",
+      "ytd": 9.3
     },
     {
       "name": "Tech",
-      "ytd": 11.9
+      "ytd": 7.2
     },
     {
       "name": "Industrials",
-      "ytd": 7.6
-    },
-    {
-      "name": "Financials",
-      "ytd": 3.6
+      "ytd": 3.7
     },
     {
       "name": "Utilities",
-      "ytd": 3.4
+      "ytd": 1.4
+    },
+    {
+      "name": "Financials",
+      "ytd": 0.7
     },
     {
       "name": "Cons Disc",
-      "ytd": -0.8
+      "ytd": -2.8
     },
     {
       "name": "Comm Svcs",
-      "ytd": -3.9
+      "ytd": -5.4
     }
   ],
   "macro": [
@@ -75,13 +75,13 @@
     },
     {
       "label": "10Y Treasury",
-      "val": "4.94%",
+      "val": "4.93%",
       "note": "real-time via yfinance"
     },
     {
       "label": "2Y Treasury",
-      "val": "4.58%",
-      "note": "spread: +70bps"
+      "val": "4.57%",
+      "note": "spread: +69bps"
     },
     {
       "label": "CPI (Jan YoY)",
@@ -96,7 +96,7 @@
     },
     {
       "label": "WTI Crude",
-      "val": "$81.7",
+      "val": "$78.7",
       "note": "real-time futures",
       "cls": "neg"
     }
@@ -105,74 +105,74 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 352.27,
-      "chg": -0.5,
-      "m1": 0.5,
-      "m3": 6.1,
-      "dd": -1.7
+      "price": 341.43,
+      "chg": -3.08,
+      "m1": -2.0,
+      "m3": 2.6,
+      "dd": -4.8
     },
     {
       "sym": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 132.82,
-      "chg": 2.28,
+      "price": 125.57,
+      "chg": -5.46,
       "m1": -25.5,
-      "m3": -39.1,
-      "dd": -44.4
+      "m3": -40.4,
+      "dd": -47.4
     },
     {
       "sym": "MSFT",
       "name": "Microsoft Corporatio",
-      "price": 457.89,
-      "chg": -3.98,
-      "m1": -15.8,
-      "m3": -7.4,
-      "dd": -17.5
+      "price": 441.6,
+      "chg": -3.56,
+      "m1": -17.0,
+      "m3": -12.5,
+      "dd": -20.4
     },
     {
       "sym": "JPM",
       "name": "JP Morgan Chase & Co",
-      "price": 312.69,
-      "chg": 0.37,
-      "m1": -8.6,
-      "m3": -11.8,
-      "dd": -13.9
+      "price": 303.18,
+      "chg": -3.04,
+      "m1": -11.4,
+      "m3": -13.0,
+      "dd": -16.6
     },
     {
       "sym": "XOM",
       "name": "ExxonMobil Holdings ",
-      "price": 163.31,
-      "chg": 0.35,
-      "m1": -0.2,
-      "m3": -1.0,
-      "dd": -12.2
+      "price": 161.01,
+      "chg": -1.41,
+      "m1": -1.5,
+      "m3": -1.8,
+      "dd": -13.5
     }
   ],
   "signals": [
     {
-      "color": "#ba7517",
-      "text": "Volatility spike active",
-      "sub": "VIX 21.8 \u2014 above normal; monitor risk"
+      "color": "#e24b4a",
+      "text": "High volatility alert",
+      "sub": "VIX 26.2 \u2014 fear elevated, consider hedges"
     },
     {
       "color": "#1d9e75",
       "text": "Energy leading YTD",
-      "sub": "+40.3% YTD \u2014 momentum sector"
+      "sub": "+38.0% YTD \u2014 momentum sector"
     },
     {
       "color": "#e24b4a",
       "text": "Comm Svcs lagging YTD",
-      "sub": "-3.9% YTD \u2014 weakest sector"
+      "sub": "-5.4% YTD \u2014 weakest sector"
     },
     {
       "color": "#1d9e75",
       "text": "Yield curve steepening",
-      "sub": "10Y\u20132Y spread 70bps \u2014 normalizing"
+      "sub": "10Y\u20132Y spread 69bps \u2014 normalizing"
     }
   ],
   "yieldCurve": {
-    "bps": 70,
-    "pct": 85
+    "bps": 69,
+    "pct": 84
   },
   "perfChart": {
     "labels": [
@@ -189,7 +189,7 @@
       102.16,
       101.21,
       98.06,
-      96.91
+      94.08
     ],
     "ndx": [
       100.0,
@@ -197,7 +197,7 @@
       105.86,
       100.25,
       96.47,
-      94.84
+      91.96
     ],
     "rut": [
       100.0,
@@ -205,7 +205,7 @@
       95.41,
       95.92,
       93.86,
-      93.3
+      90.51
     ]
   }
 }
