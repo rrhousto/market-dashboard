@@ -1,5 +1,5 @@
 {
-  "asOf": "Dec 11, 2026 07:29 UTC",
+  "asOf": "Dec 11, 2026 10:46 UTC",
   "indices": {
     "spx": {
       "val": "7,047",
@@ -17,7 +17,7 @@
       "ytd": "+5.8%"
     },
     "vix": {
-      "val": "26.23",
+      "val": "26.07",
       "note": "elevated \u00b7 caution"
     }
   },
@@ -96,7 +96,7 @@
     },
     {
       "label": "WTI Crude",
-      "val": "$78.7",
+      "val": "$77.7",
       "note": "real-time futures",
       "cls": "neg"
     }
@@ -152,7 +152,7 @@
     {
       "color": "#e24b4a",
       "text": "High volatility alert",
-      "sub": "VIX 26.2 \u2014 fear elevated, consider hedges"
+      "sub": "VIX 26.1 \u2014 fear elevated, consider hedges"
     },
     {
       "color": "#1d9e75",
