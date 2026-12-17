@@ -1,5 +1,5 @@
 {
-  "asOf": "Dec 16, 2026 22:30 UTC",
+  "asOf": "Dec 17, 2026 01:42 UTC",
   "indices": {
     "spx": {
       "val": "6,974",
@@ -23,48 +23,48 @@
   },
   "sectors": [
     {
-      "name": "Energy",
-      "ytd": 27.8
-    },
-    {
-      "name": "Cons Staples",
-      "ytd": 15.1
-    },
-    {
-      "name": "Health",
-      "ytd": 14.8
-    },
-    {
-      "name": "Real Estate",
-      "ytd": 11.0
-    },
-    {
       "name": "Tech",
-      "ytd": 8.9
-    },
-    {
-      "name": "Materials",
-      "ytd": 5.3
-    },
-    {
-      "name": "Industrials",
-      "ytd": 2.2
-    },
-    {
-      "name": "Utilities",
-      "ytd": -0.8
+      "ytd": NaN
     },
     {
       "name": "Financials",
-      "ytd": -2.0
+      "ytd": NaN
+    },
+    {
+      "name": "Health",
+      "ytd": NaN
+    },
+    {
+      "name": "Energy",
+      "ytd": NaN
+    },
+    {
+      "name": "Utilities",
+      "ytd": NaN
     },
     {
       "name": "Cons Disc",
-      "ytd": -3.6
+      "ytd": NaN
+    },
+    {
+      "name": "Cons Staples",
+      "ytd": NaN
+    },
+    {
+      "name": "Industrials",
+      "ytd": NaN
+    },
+    {
+      "name": "Materials",
+      "ytd": NaN
+    },
+    {
+      "name": "Real Estate",
+      "ytd": NaN
     },
     {
       "name": "Comm Svcs",
-      "ytd": -6.1
+      "ytd": NaN
     }
   ],
   "macro": [
@@ -96,7 +96,7 @@
     },
     {
       "label": "WTI Crude",
-      "val": "$78.7",
+      "val": "$79.1",
       "note": "real-time futures",
       "cls": "neg"
     }
@@ -105,47 +105,47 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 326.57,
-      "chg": -0.34,
-      "m1": -7.4,
-      "m3": -2.8,
-      "dd": -8.9
+      "price": NaN,
+      "chg": NaN,
+      "m1": NaN,
+      "m3": NaN,
+      "dd": NaN
     },
     {
       "sym": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 123.28,
-      "chg": 3.41,
-      "m1": -20.9,
-      "m3": -44.4,
-      "dd": -48.4
+      "price": NaN,
+      "chg": NaN,
+      "m1": NaN,
+      "m3": NaN,
+      "dd": NaN
     },
     {
       "sym": "MSFT",
       "name": "Microsoft Corporatio",
-      "price": 422.29,
-      "chg": 0.0,
-      "m1": -18.3,
-      "m3": -14.3,
-      "dd": -23.9
+      "price": NaN,
+      "chg": NaN,
+      "m1": NaN,
+      "m3": NaN,
+      "dd": NaN
     },
     {
       "sym": "JPM",
       "name": "JP Morgan Chase & Co",
-      "price": 292.01,
-      "chg": 0.55,
-      "m1": -13.7,
-      "m3": -16.1,
-      "dd": -19.6
+      "price": NaN,
+      "chg": NaN,
+      "m1": NaN,
+      "m3": NaN,
+      "dd": NaN
     },
     {
       "sym": "XOM",
       "name": "ExxonMobil Holdings ",
-      "price": 146.9,
-      "chg": 0.18,
-      "m1": -12.0,
-      "m3": -9.6,
-      "dd": -21.1
+      "price": NaN,
+      "chg": NaN,
+      "m1": NaN,
+      "m3": NaN,
+      "dd": NaN
     }
   ],
   "signals": [
@@ -156,13 +156,13 @@
     },
     {
       "color": "#1d9e75",
-      "text": "Energy leading YTD",
-      "sub": "+27.8% YTD \u2014 momentum sector"
+      "text": "Tech leading YTD",
+      "sub": "+nan% YTD \u2014 momentum sector"
     },
     {
       "color": "#e24b4a",
       "text": "Comm Svcs lagging YTD",
-      "sub": "-6.1% YTD \u2014 weakest sector"
+      "sub": "nan% YTD \u2014 weakest sector"
     },
     {
       "color": "#1d9e75",
