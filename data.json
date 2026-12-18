@@ -1,66 +1,66 @@
 {
-  "asOf": "Dec 17, 2026 19:34 UTC",
+  "asOf": "Dec 18, 2026 00:13 UTC",
   "indices": {
     "spx": {
-      "val": "7,170",
-      "chg": "+2.81%",
-      "ytd": "+4.5%"
+      "val": "7,197",
+      "chg": "+3.19%",
+      "ytd": "+4.9%"
     },
     "ndx": {
-      "val": "24,335",
-      "chg": "+3.78%",
-      "ytd": "+4.7%"
+      "val": "24,420",
+      "chg": "+4.14%",
+      "ytd": "+5.1%"
     },
     "rut": {
-      "val": "2,663",
-      "chg": "+2.17%",
-      "ytd": "+6.2%"
+      "val": "2,668",
+      "chg": "+2.34%",
+      "ytd": "+6.4%"
     },
     "vix": {
-      "val": "20.44",
+      "val": "20.38",
       "note": "elevated \u00b7 caution"
     }
   },
   "sectors": [
     {
       "name": "Energy",
-      "ytd": 31.0
-    },
-    {
-      "name": "Cons Staples",
-      "ytd": 15.2
+      "ytd": 31.1
     },
     {
       "name": "Health",
-      "ytd": 15.1
+      "ytd": 15.8
+    },
+    {
+      "name": "Cons Staples",
+      "ytd": 15.5
     },
     {
       "name": "Tech",
-      "ytd": 14.4
+      "ytd": 15.1
     },
     {
       "name": "Real Estate",
-      "ytd": 11.8
+      "ytd": 12.1
     },
     {
       "name": "Materials",
-      "ytd": 6.1
+      "ytd": 6.4
     },
     {
       "name": "Industrials",
-      "ytd": 3.9
+      "ytd": 4.4
     },
     {
       "name": "Utilities",
-      "ytd": 0.5
+      "ytd": 1.0
     },
     {
       "name": "Financials",
-      "ytd": -0.3
+      "ytd": -0.0
     },
     {
       "name": "Cons Disc",
-      "ytd": -2.3
+      "ytd": -1.9
     },
     {
       "name": "Comm Svcs",
@@ -75,13 +75,13 @@
     },
     {
       "label": "10Y Treasury",
-      "val": "4.98%",
+      "val": "4.97%",
       "note": "real-time via yfinance"
     },
     {
       "label": "2Y Treasury",
-      "val": "4.62%",
-      "note": "spread: +70bps"
+      "val": "4.61%",
+      "note": "spread: +69bps"
     },
     {
       "label": "CPI (Jan YoY)",
@@ -96,7 +96,7 @@
     },
     {
       "label": "WTI Crude",
-      "val": "$80.7",
+      "val": "$80.5",
       "note": "real-time futures",
       "cls": "neg"
     }
@@ -105,8 +105,8 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": 328.61,
-      "chg": 0.62,
+      "price": 328.73,
+      "chg": 0.66,
       "m1": -6.6,
       "m3": -3.0,
       "dd": -8.3
@@ -114,17 +114,17 @@
     {
       "sym": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 137.49,
-      "chg": 11.53,
-      "m1": -11.4,
-      "m3": -39.4,
-      "dd": -42.4
+      "price": 137.77,
+      "chg": 11.75,
+      "m1": -11.2,
+      "m3": -39.3,
+      "dd": -42.3
     },
     {
       "sym": "MSFT",
       "name": "Microsoft Corporatio",
-      "price": 439.12,
-      "chg": 3.99,
+      "price": 439.2,
+      "chg": 4.0,
       "m1": -13.1,
       "m3": -12.3,
       "dd": -20.8
@@ -132,20 +132,20 @@
     {
       "sym": "JPM",
       "name": "JP Morgan Chase & Co",
-      "price": 300.27,
-      "chg": 2.83,
-      "m1": -9.0,
-      "m3": -14.3,
-      "dd": -17.4
+      "price": 300.9,
+      "chg": 3.04,
+      "m1": -8.8,
+      "m3": -14.1,
+      "dd": -17.2
     },
     {
       "sym": "XOM",
       "name": "ExxonMobil Holdings ",
-      "price": 149.89,
-      "chg": 2.04,
-      "m1": -10.4,
-      "m3": -4.7,
-      "dd": -19.4
+      "price": 150.13,
+      "chg": 2.2,
+      "m1": -10.2,
+      "m3": -4.6,
+      "dd": -19.3
     }
   ],
   "signals": [
@@ -157,7 +157,7 @@
     {
       "color": "#1d9e75",
       "text": "Energy leading YTD",
-      "sub": "+31.0% YTD \u2014 momentum sector"
+      "sub": "+31.1% YTD \u2014 momentum sector"
     },
     {
       "color": "#e24b4a",
@@ -167,12 +167,12 @@
     {
       "color": "#1d9e75",
       "text": "Yield curve steepening",
-      "sub": "10Y\u20132Y spread 70bps \u2014 normalizing"
+      "sub": "10Y\u20132Y spread 69bps \u2014 normalizing"
     }
   ],
   "yieldCurve": {
-    "bps": 70,
-    "pct": 85
+    "bps": 69,
+    "pct": 84
   },
   "perfChart": {
     "labels": [
@@ -189,7 +189,7 @@
       102.16,
       101.21,
       98.06,
-      95.73
+      96.09
     ],
     "ndx": [
       100.0,
@@ -197,7 +197,7 @@
       105.86,
       100.25,
       96.47,
-      95.91
+      96.24
     ],
     "rut": [
       100.0,
@@ -205,7 +205,7 @@
       95.41,
       95.92,
       93.86,
-      90.86
+      91.01
     ]
   }
 }
