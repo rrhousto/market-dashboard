@@ -1,70 +1,70 @@
 {
-  "asOf": "Dec 24, 2026 01:10 UTC",
+  "asOf": "Dec 24, 2026 20:29 UTC",
   "indices": {
     "spx": {
-      "val": "7,378",
-      "chg": "+0.82%",
-      "ytd": "+7.6%"
+      "val": "7,431",
+      "chg": "+0.71%",
+      "ytd": "+8.3%"
     },
     "ndx": {
-      "val": "25,029",
-      "chg": "+1.14%",
-      "ytd": "+7.7%"
+      "val": "25,187",
+      "chg": "+0.63%",
+      "ytd": "+8.4%"
     },
     "rut": {
-      "val": "2,689",
-      "chg": "+0.44%",
-      "ytd": "+7.2%"
+      "val": "2,701",
+      "chg": "+0.47%",
+      "ytd": "+7.7%"
     },
     "vix": {
-      "val": "15.68",
+      "val": "14.82",
       "note": "calm \u00b7 normal"
     }
   },
   "sectors": [
     {
-      "name": "Tech",
-      "ytd": NaN
-    },
-    {
-      "name": "Financials",
-      "ytd": NaN
+      "name": "Energy",
+      "ytd": 39.6
     },
     {
       "name": "Health",
-      "ytd": NaN
-    },
-    {
-      "name": "Energy",
-      "ytd": NaN
-    },
-    {
-      "name": "Utilities",
-      "ytd": NaN
-    },
-    {
-      "name": "Cons Disc",
-      "ytd": NaN
+      "ytd": 18.6
     },
     {
       "name": "Cons Staples",
-      "ytd": NaN
+      "ytd": 18.0
     },
     {
-      "name": "Industrials",
-      "ytd": NaN
-    },
-    {
-      "name": "Materials",
-      "ytd": NaN
+      "name": "Tech",
+      "ytd": 16.7
     },
     {
       "name": "Real Estate",
-      "ytd": NaN
+      "ytd": 15.7
+    },
+    {
+      "name": "Materials",
+      "ytd": 10.1
+    },
+    {
+      "name": "Industrials",
+      "ytd": 8.6
+    },
+    {
+      "name": "Utilities",
+      "ytd": 4.1
+    },
+    {
+      "name": "Financials",
+      "ytd": 3.8
     },
     {
       "name": "Comm Svcs",
-      "ytd": NaN
+      "ytd": 2.2
+    },
+    {
+      "name": "Cons Disc",
+      "ytd": 1.4
     }
   ],
   "macro": [
@@ -81,7 +81,7 @@
     {
       "label": "2Y Treasury",
       "val": "4.67%",
-      "note": "spread: +69bps"
+      "note": "spread: +70bps"
     },
     {
       "label": "CPI (Jan YoY)",
@@ -96,7 +96,7 @@
     },
     {
       "label": "WTI Crude",
-      "val": "$81.2",
+      "val": "$80.9",
       "note": "real-time futures",
       "cls": "neg"
     }
@@ -105,74 +105,74 @@
     {
       "sym": "AAPL",
       "name": "Apple Inc.",
-      "price": NaN,
-      "chg": NaN,
-      "m1": NaN,
-      "m3": NaN,
-      "dd": NaN
+      "price": 345.67,
+      "chg": 0.95,
+      "m1": -2.4,
+      "m3": 2.2,
+      "dd": -3.6
     },
     {
       "sym": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": NaN,
-      "chg": NaN,
-      "m1": NaN,
-      "m3": NaN,
-      "dd": NaN
+      "price": 141.83,
+      "chg": 0.72,
+      "m1": -8.6,
+      "m3": -37.9,
+      "dd": -40.6
     },
     {
       "sym": "MSFT",
       "name": "Microsoft Corporatio",
-      "price": NaN,
-      "chg": NaN,
-      "m1": NaN,
-      "m3": NaN,
-      "dd": NaN
+      "price": 466.63,
+      "chg": 1.4,
+      "m1": -6.0,
+      "m3": -8.2,
+      "dd": -15.9
     },
     {
       "sym": "JPM",
       "name": "JP Morgan Chase & Co",
-      "price": NaN,
-      "chg": NaN,
-      "m1": NaN,
-      "m3": NaN,
-      "dd": NaN
+      "price": 311.5,
+      "chg": 0.81,
+      "m1": -1.8,
+      "m3": -7.0,
+      "dd": -14.3
     },
     {
       "sym": "XOM",
       "name": "ExxonMobil Holdings ",
-      "price": NaN,
-      "chg": NaN,
-      "m1": NaN,
-      "m3": NaN,
-      "dd": NaN
+      "price": 160.16,
+      "chg": 0.62,
+      "m1": 1.2,
+      "m3": -0.8,
+      "dd": -13.9
     }
   ],
   "signals": [
     {
       "color": "#1d9e75",
       "text": "Volatility calm",
-      "sub": "VIX 15.7 \u2014 normal range"
+      "sub": "VIX 14.8 \u2014 normal range"
     },
     {
       "color": "#1d9e75",
-      "text": "Tech leading YTD",
-      "sub": "+nan% YTD \u2014 momentum sector"
+      "text": "Energy leading YTD",
+      "sub": "+39.6% YTD \u2014 momentum sector"
     },
     {
       "color": "#e24b4a",
-      "text": "Comm Svcs lagging YTD",
-      "sub": "nan% YTD \u2014 weakest sector"
+      "text": "Cons Disc lagging YTD",
+      "sub": "1.4% YTD \u2014 weakest sector"
     },
     {
       "color": "#1d9e75",
       "text": "Yield curve steepening",
-      "sub": "10Y\u20132Y spread 69bps \u2014 normalizing"
+      "sub": "10Y\u20132Y spread 70bps \u2014 normalizing"
     }
   ],
   "yieldCurve": {
-    "bps": 69,
-    "pct": 84
+    "bps": 70,
+    "pct": 85
   },
   "perfChart": {
     "labels": [
@@ -189,7 +189,7 @@
       102.16,
       101.21,
       98.06,
-      98.51
+      99.22
     ],
     "ndx": [
       100.0,
@@ -197,7 +197,7 @@
       105.86,
       100.25,
       96.47,
-      98.64
+      99.26
     ],
     "rut": [
       100.0,
@@ -205,7 +205,7 @@
       95.41,
       95.92,
       93.86,
-      91.73
+      92.16
     ]
   }
 }
